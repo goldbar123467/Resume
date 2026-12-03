@@ -1,7 +1,5 @@
 # Clark Kitchen
 
-Carmel, IN | (260) 388-1976 | clarkkitchen22@gmail.com
-
 [linkedin.com/in/clark-kitchen-37540219b](https://www.linkedin.com/in/clark-kitchen-37540219b/) | [github.com/goldbar123467](https://github.com/goldbar123467) | [kaggle.com/clarkkitchen](https://www.kaggle.com/clarkkitchen)
 
 ## Education
