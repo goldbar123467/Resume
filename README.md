@@ -42,6 +42,14 @@ Coursework: Topics in AI, Applications of Computability, Full Stack Web Developm
 
 ## Educational Software and ML Projects
 
+**IMSAcraft**, Creator and Lead Developer | Multiplayer browser action RPG | 2026 – Present | [upsidedownatlas.com](https://upsidedownatlas.com/)
+
+- Launched to 30 players. 26 of them played in the last 30 days and half played in the last week. They logged 99+ hours across 1,200+ mission runs in the first six weeks, with up to 15 players on the busiest day.
+- 19 characters have reached level 50 or higher, and one has reached level 91. Level 50 takes about 4 hours by design, so these are players who kept coming back.
+- Built and run the whole live game: a 3D browser client (TypeScript, Three.js), a Node.js game server that decides all loot and progress so players can't cheat, and PostgreSQL on Supabase for accounts and saves.
+- Built an admin dashboard that tracks player activity, mission clear rates and the in-game economy, and used it to find balance and stability problems.
+- Planned and directed development with AI coding agents (Claude Code) across a 300+ phase roadmap: ~150k lines of TypeScript and 200+ automated test files, deployed through GitHub Actions to a VPS behind Cloudflare Tunnel.
+
 **The Lord's Ledger** | React, Vite, Tailwind CSS | [github.com/goldbar123467/The-Lords-Ledger](https://github.com/goldbar123467/The-Lords-Ledger)
 
 - Built a browser-based medieval economics simulation for 6th-grade social studies and ran it as a PBL unit: students wrote a companion guide and, in a QA role, reported bugs that drove fixes to the game.
