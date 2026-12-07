@@ -60,7 +60,7 @@ Coursework: Topics in AI, Applications of Computability, Full Stack Web Developm
 
 ## Graduate Research
 
-- “Training Time? Search versus Self-Play PPO Agent in Checkers,” research proposal, CS 681, Oct 2026.
+- “Training Time? Search versus Self-Play PPO Agent in Checkers,” research paper, CS 681, Dec 2026.
 - “From Static Prompts to Agentic Ranges: A Taxonomy of LLM Cybersecurity Benchmarks,” literature review, CS 626, July 2026.
 
 ## Skills
